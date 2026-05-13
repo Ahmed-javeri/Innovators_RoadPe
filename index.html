@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Techanthon.</title>
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Syne:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#home" data-rapid>Techanthon.</a>
+        <nav class="main-nav" aria-label="Primary">
+          <a href="#home" class="nav-link"><span data-rapid>Home</span> <span>↗</span></a>
+          <a href="#about" class="nav-link"><span data-rapid>About</span> <span>↗</span></a>
+          <a href="#community" class="nav-link"><span data-rapid>Community</span> <span>↗</span></a>
+          <a href="#contact" class="nav-cta"><span data-rapid>Contact</span> <span>→</span></a>
+        </nav>
+      </header>
+
+      <div class="floating-ui">
+        <button class="floating-dot" type="button" aria-label="Quick action"></button>
+        <button class="floating-menu" type="button" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <div class="sphere-stage" aria-hidden="true">
+        <div class="sphere-orbit" id="sphereOrbit">
+          <canvas id="sphereCanvas"></canvas>
+        </div>
+      </div>
+
+      <main class="page" id="home">
+        <section class="hero section">
+          <div class="hero-floats">
+            <span class="hero-word hero-word-top" data-rapid>Different</span>
+            <span class="hero-word hero-word-right" data-rapid>Creative</span>
+            <span class="hero-word hero-word-bottom" data-rapid>Approach</span>
+          </div>
+          <div class="hero-copy">
+            <p class="eyebrow" data-reveal data-rapid>Creative systems for the brands shaping tomorrow.</p>
+            <div class="scroll-cue" data-reveal>
+              <span data-rapid>Scroll</span>
+              <span>↓</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="statement section">
+          <p class="statement-lines" data-reveal>
+            <span data-rapid>With emotion we design the</span>
+            <span data-rapid>systems that turn digital</span>
+            <span data-rapid>moments into living brand</span>
+            <span data-rapid>gravity.</span>
+          </p>
+        </section>
+
+        <section class="about section" id="about">
+          <div class="about-copy">
+            <a class="pill-link" href="#contact" data-reveal><span data-rapid>About Us</span> <span>→</span></a>
+            <p data-reveal>
+              Techanthon blends strategy, art direction, motion, and product thinking into a single studio rhythm.
+              We build identity systems that feel tactile, cinematic, and precise enough to hold up at every screen
+              size.
+            </p>
+            <p data-reveal>
+              Every launch is treated like a living installation: editorial pacing, 3D motion, and interaction design
+              tuned to create emotional recall. The result is work that performs like software and lands like culture.
+            </p>
+            <figure class="about-team" data-reveal>
+              <img src="./assets/team-photo.jpg" alt="Techanthon creative team" />
+            </figure>
+          </div>
+        </section>
+
+        <section class="trusted section">
+          <div class="trusted-heading">
+            <p class="section-kicker" data-reveal data-rapid>TRUSTED BY</p>
+            <div class="leaders-pill" data-reveal><span data-rapid>leaders</span></div>
+          </div>
+          <div class="trusted-grid">
+            <div class="logo-cell cell-sm" data-reveal><img src="./assets/trusted-section/aptos-labs-logo.svg" alt="Aptos Labs" /></div>
+            <div class="logo-cell cell-sm" data-reveal><img src="./assets/trusted-section/bella-kitchenware-logo.svg" alt="Bella Kitchenware" /></div>
+            <div class="logo-cell cell-sm" data-reveal><img src="./assets/trusted-section/frontify-logo.svg" alt="Frontify" /></div>
+            <div class="logo-cell cell-sm" data-reveal><img src="./assets/trusted-section/jasper.ai-logo.svg" alt="Jasper AI" /></div>
+            <div class="logo-cell cell-sm" data-reveal><img src="./assets/trusted-section/lando-norris-logo.svg" alt="Lando Norris" /></div>
+            <div class="logo-cell cell-sm" data-reveal><img src="./assets/trusted-section/microsoft-logo.svg" alt="Microsoft" /></div>
+            <div class="logo-cell cell-lg" data-reveal><img src="./assets/trusted-section/pwc-logo.svg" alt="PwC" /></div>
+            <div class="logo-cell cell-lg" data-reveal><img src="./assets/trusted-section/salesforce-logo.svg" alt="Salesforce" /></div>
+            <div class="logo-cell cell-lg" data-reveal><img src="./assets/trusted-section/slack-logo.svg" alt="Slack" /></div>
+            <div class="logo-cell cell-lg" data-reveal><img src="./assets/trusted-section/steven-bartlett-logo.svg" alt="Steven Bartlett" /></div>
+            <div class="logo-cell cell-lg" data-reveal><img src="./assets/trusted-section/trevor-noah-logo.svg" alt="Trevor Noah" /></div>
+            <div class="logo-cell cell-lg" data-reveal><img src="./assets/trusted-section/webflow-logo.svg" alt="Webflow" /></div>
+          </div>
+        </section>
+
+        <section class="featured section" id="community">
+          <div class="featured-header">
+            <div class="featured-title-block">
+              <p class="section-kicker" data-reveal data-rapid>featured work</p>
+              <p class="featured-description" data-reveal>
+                Campaign systems, product launches, and editorial worlds built to feel premium at first glance and
+                unforgettable on return.
+              </p>
+            </div>
+            <span class="featured-ghost" data-reveal>f1</span>
+          </div>
+
+          <div class="featured-grid">
+            <div class="featured-column">
+              <article class="work-card work-card-xl" data-reveal>
+                <img src="./assets/casestudies/case-study-aether1.webp" alt="Aether Protocol project artwork" />
+                <div class="work-card-meta">
+                  <h3 class="work-title"><span data-rapid>Aether Protocol</span> <span class="work-arrow">↗</span></h3>
+                  <p>Immersive launch language for a future-facing product ecosystem.</p>
+                </div>
+              </article>
+
+              <article class="work-card" data-reveal>
+                <img src="./assets/casestudies/case-study-bella.webp" alt="Bella Objects project artwork" />
+                <div class="work-card-meta">
+                  <h3 class="work-title"><span data-rapid>Bella Objects</span> <span class="work-arrow">↗</span></h3>
+                  <p>Editorial e-commerce motion built for a tactile household brand.</p>
+                </div>
+              </article>
+
+              <article class="work-card sphere-target" data-reveal>
+                <img src="./assets/casestudies/case-study-cmcc.jpg" alt="CMCC Futures project artwork" />
+                <div class="work-card-meta">
+                  <h3 class="work-title"><span data-rapid>CMCC Futures</span> <span class="work-arrow">↗</span></h3>
+                  <p>High-trust visual storytelling for a finance-native global audience.</p>
+                </div>
+              </article>
+
+              <article class="work-card" data-reveal>
+                <img src="./assets/casestudies/case-study-totem.jpg" alt="Totem OS project artwork" />
+                <div class="work-card-meta">
+                  <h3 class="work-title"><span data-rapid>Totem OS</span> <span class="work-arrow">↗</span></h3>
+                  <p>A kinetic identity wrapped around ritual, wellness, and discovery.</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="featured-column featured-column-offset">
+              <article class="work-card" data-reveal>
+                <img src="./assets/casestudies/case-study-david-lee.jpg" alt="David Lee Atelier project artwork" />
+                <div class="work-card-meta">
+                  <h3 class="work-title"><span data-rapid>David Lee Atelier</span> <span class="work-arrow">↗</span></h3>
+                  <p>Luxury storytelling with portrait-led interaction and quiet drama.</p>
+                </div>
+              </article>
+
+              <article class="work-card work-card-xl" data-reveal>
+                <img src="./assets/casestudies/case-study-jasper.webp" alt="Jasper AI campaign artwork" />
+                <div class="work-card-meta">
+                  <h3 class="work-title"><span data-rapid>Jasper Intelligence</span> <span class="work-arrow">↗</span></h3>
+                  <p>Vibrant product narratives translating AI into something human and useful.</p>
+                </div>
+              </article>
+
+              <article class="work-card" data-reveal>
+                <img src="./assets/casestudies/case-study-lando.jpg" alt="Lando Launch project artwork" />
+                <div class="work-card-meta">
+                  <h3 class="work-title"><span data-rapid>Lando Launch</span> <span class="work-arrow">↗</span></h3>
+                  <p>Performance-led digital design with bold pacing and motorsport energy.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="zoom-sequence section">
+          <div class="zoom-pin">
+            <div class="zoom-copy">
+              <p class="zoom-line" data-rapid>Stories arrive</p>
+              <p class="zoom-line" data-rapid>in layers of</p>
+              <p class="zoom-line" data-rapid>motion and signal.</p>
+            </div>
+            <div class="zoom-stack">
+              <article class="zoom-card"><video src="./assets/videos/siteclip-01.mp4" autoplay muted loop playsinline></video></article>
+              <article class="zoom-card"><video src="./assets/videos/siteclip-02.mp4" autoplay muted loop playsinline></video></article>
+              <article class="zoom-card"><video src="./assets/videos/siteclip-03.mp4" autoplay muted loop playsinline></video></article>
+              <article class="zoom-card"><img src="./assets/casestudies/case-study-uplink.webp" alt="Uplink visual" /></article>
+              <article class="zoom-card"><video src="./assets/videos/siteclip-04.mp4" autoplay muted loop playsinline></video></article>
+              <article class="zoom-card"><img src="./assets/clients/client-vitalxp-2.jpg" alt="VitalXP campaign visual" /></article>
+              <article class="zoom-card"><video src="./assets/videos/siteclip-05.mp4" autoplay muted loop playsinline></video></article>
+              <article class="zoom-card"><img src="./assets/casestudies/featured-work/ob-lead.jpg" alt="OB lead visual" /></article>
+              <article class="zoom-card"><img src="./assets/clients/client-save-invest-5.webp" alt="Save & Invest campaign visual" /></article>
+            </div>
+          </div>
+        </section>
+
+        <section class="recognition section">
+          <div class="recognition-title" data-reveal>
+            <h2><span data-rapid>Recognition</span><sup>5G</sup></h2>
+            <h3><span>+</span> <span data-rapid>REWARDS</span></h3>
+          </div>
+          <div class="awards-list">
+            <article class="award-row" data-reveal>
+              <span class="award-index">01</span>
+              <h4 data-rapid>Site of the Year</h4>
+              <p>Honored for immersive creative direction and motion-led storytelling.</p>
+            </article>
+            <article class="award-row" data-reveal>
+              <span class="award-index">02</span>
+              <h4 data-rapid>Digital Craft Gold</h4>
+              <p>Recognized for precision-built interfaces and sensory interaction design.</p>
+            </article>
+            <article class="award-row" data-reveal>
+              <span class="award-index">03</span>
+              <h4 data-rapid>Brand Experience Jury Pick</h4>
+              <p>Selected for blending campaign emotion with product-level clarity.</p>
+            </article>
+            <article class="award-row" data-reveal>
+              <span class="award-index">04</span>
+              <h4 data-rapid>Animation Excellence</h4>
+              <p>Celebrated for scroll choreography and cinematic pacing across the page.</p>
+            </article>
+            <article class="award-row" data-reveal>
+              <span class="award-index">05</span>
+              <h4 data-rapid>Creative Technology Honor</h4>
+              <p>Recognized for merging real-time 3D visuals with editorial interface craft.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="x-transition section">
+          <div class="x-pin">
+            <div class="x-bleed"></div>
+            <div class="x-mark">X</div>
+            <p class="x-center-copy" data-rapid>Everything opens when identity starts to move.</p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer section" id="contact">
+        <div class="footer-top">
+          <div class="footer-cta">
+            <p class="footer-big" data-rapid>HOW ABOUT</p>
+            <p class="footer-big" data-rapid>WE DO A THING</p>
+            <p class="footer-big" data-rapid>OR TWO,</p>
+            <a class="pill-link footer-pill" href="mailto:hello@techanthon.co"><span data-rapid>GET IN TOUCH</span> <span>→</span></a>
+            <p class="footer-lockup"><span data-rapid>TO</span> <span class="footer-plus">+</span> <span data-rapid>GETHER</span></p>
+          </div>
+
+          <div class="footer-links">
+            <a href="#home"><span data-rapid>Studio</span> <span>↗</span></a>
+            <a href="#about"><span data-rapid>Process</span> <span>↗</span></a>
+            <a href="#community"><span data-rapid>Launches</span> <span>↗</span></a>
+            <a href="#contact"><span data-rapid>Contact</span> <span>↗</span></a>
+            <a href="#home"><span data-rapid>Journal</span> <span>↗</span></a>
+            <a href="#home"><span data-rapid>Strategy</span> <span>↗</span></a>
+            <a href="#community"><span data-rapid>Motion</span> <span>↗</span></a>
+            <a href="#community"><span data-rapid>3D Systems</span> <span>↗</span></a>
+            <a href="#about"><span data-rapid>Culture</span> <span>↗</span></a>
+            <a href="#contact"><span data-rapid>Partnerships</span> <span>↗</span></a>
+            <a href="#home"><span data-rapid>Branding</span> <span>↗</span></a>
+            <a href="#community"><span data-rapid>Editorial</span> <span>↗</span></a>
+            <a href="#contact"><span data-rapid>Careers</span> <span>↗</span></a>
+            <a href="#home"><span data-rapid>Press</span> <span>↗</span></a>
+            <a href="#about"><span data-rapid>Manifesto</span> <span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-ai">
+            <p>ASK AI FOR SUMMARY OF</p>
+            <div class="ai-logos">
+              <img src="./assets/ai/claude-logo.svg" alt="Claude" />
+              <img src="./assets/ai/chatgpt-logo.svg" alt="ChatGPT" />
+              <img src="./assets/ai/google-ai-logo.svg" alt="Google AI" />
+              <img src="./assets/ai/perplexity-logo.svg" alt="Perplexity" />
+            </div>
+          </div>
+
+          <div class="footer-brandline">
+            <button class="floating-menu footer-menu" type="button" aria-label="Open menu">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+            <span class="footer-brand" data-rapid>TECHANTHON.</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r160/three.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
